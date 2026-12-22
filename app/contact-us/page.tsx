@@ -340,16 +340,16 @@ const ContactUsPage = () => {
                 What are your pricing plans?
               </h3>
               <p className="font-manrope text-[16px] text-[#CECFD2] leading-[150%]">
-                We offer flexible pricing plans to suit different needs, from individual job seekers to enterprise solutions. Contact us at hello@aipply.io for detailed pricing information.
+                Start free. Premium is ₹666 a month and includes auto apply. Write to hello@aipply.io for anything else.
               </p>
             </div>
 
             <div className="bg-[#111111] p-6 rounded-[20px] border border-[#333741]">
               <h3 className="font-manrope text-[18px] font-semibold text-white mb-3">
-                Do you support international job searches?
+                Which job portals do you support?
               </h3>
               <p className="font-manrope text-[16px] text-[#CECFD2] leading-[150%]">
-                Yes! AiPply supports job searches globally. Our AI can adapt to different markets, job board formats, and application requirements across various countries.
+                AiPply is built for job seekers in India. We apply on Indian job portals like Naukri, Hirist, Cutshort and Internshala, plus Indeed and LinkedIn.
               </p>
             </div>
 

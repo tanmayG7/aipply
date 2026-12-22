@@ -87,7 +87,7 @@ const AboutUsPage = () => {
                 From that question, <strong className="text-[#52A9FF]">AiPply</strong> was born — a copilot that <strong>finds jobs, tailors resumes, and applies for you.</strong>
               </p>
               <p className="font-manrope font-normal text-[18px] custom-md:text-[20px] leading-[160%] text-[#CECFD2]">
-                we&apos;re building fast, staying user-first, and focused on helping people get hired — globally.
+                we&apos;re building fast, staying user-first, and focused on helping people across India get hired.
               </p>
             </div>
           </div>
