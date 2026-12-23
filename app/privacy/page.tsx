@@ -220,26 +220,10 @@ export default function PrivacyPolicy() {
                     </p>
                   </section>
 
-                  {/* California Privacy Rights */}
-                  <section>
-                    <h2 className="font-manrope text-[24px] font-semibold text-[#F5F5F6] mb-4">
-                      11. California Privacy Rights (CCPA)
-                    </h2>
-                    <p className="font-manrope text-[16px] leading-[24px] mb-4">
-                      If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA):
-                    </p>
-                    <ul className="list-disc pl-6 space-y-2">
-                      <li>Right to know what personal information is collected</li>
-                      <li>Right to delete personal information</li>
-                      <li>Right to opt-out of the sale of personal information</li>
-                      <li>Right to non-discrimination for exercising CCPA rights</li>
-                    </ul>
-                  </section>
-
                   {/* Updates */}
                   <section>
                     <h2 className="font-manrope text-[24px] font-semibold text-[#F5F5F6] mb-4">
-                      12. Policy Updates
+                      11. Policy Updates
                     </h2>
                     <p className="font-manrope text-[16px] leading-[24px]">
                       We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the &quot;Last updated&quot; date.
@@ -249,7 +233,7 @@ export default function PrivacyPolicy() {
                   {/* Contact */}
                   <section>
                     <h2 className="font-manrope text-[24px] font-semibold text-[#F5F5F6] mb-4">
-                      13. Contact Us
+                      12. Contact Us
                     </h2>
                     <p className="font-manrope text-[16px] leading-[24px] mb-4">
                       If you have any questions about this Privacy Policy or wish to exercise your privacy rights, please contact us:
